@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registeration Form</title>
+</head>
+<body>
+    <form action="register.html" method="post">
+        <fieldset>
+            <legend>Personal Details</legend>
+            <p>Please fill out the form below to register for the event:</p>
+            <label for="fullname">Full Name:</label>
+            <input type="text" name="fullname" id="fullname" placeholder="Enter your full name" required><br>
+            <label for="email">Email:</label>
+            <input type="email" name="email" id="email" placeholder="Enter your email" required><br>
+            <label for="password">Password:</label>
+            <input type="password" name="password" id="password" placeholder="Enter your password" required><br>
+            <label for="d.o.b">Date of Birth:</label>
+            <input type="date" name="d.o.b" id="d.o.b" placeholder="Enter your date of birth" required><br>
+            <label for="profile_picture">Profile Picture:</label>  
+            <input type="file" name="profile_picture" id="profile_picture" accept="image/*" required><br>
+            <fieldset>
+                <legend>Event Preferences</legend><label><input type="radio" name="male" value="male">Male</label>
+                <br>
+                <label><input type="radio" name="female" value="female">female</label>
+                <br>
+                <label><input type="radio" name="Others" value="Others">Others</label>
+        <label><input type="checkbox" name="Web" value="Web Development">Web Development</label>
+        <label><input type="checkbox" name="Blockchain" value="Blockchain">Blockchain</label>
+         <label><input type="checkbox" name="AI" value="AI">AI/ML</label><br>
+        <select name="Shirt-size" id="">
+            <option value="S">Small</option>
+            <option value="M">Medium</option>
+            <option value="L">Large</option>
+            <option value="XL">Extra Large</option>
+        </select><br>
+        <p>We would like to hear from you</p>
+        <textarea name="comments" id="comments" placeholder="Tell us why you want to attend?" rows="5" cols="20"></textarea><br>
+        </fieldset><br>
+
+        <input type="submit" value="Register">
+
+
+        </fieldset>
+    </form>
+</body>
+</html>

@@ -38,6 +38,29 @@
                 <li>Learn about different semantic elements</li>
                 <li>Implement semantic HTML in projects</li>
             </ul>
+            <form action="/submit" method="post">
+                <fieldset>
+                    <legend>Registration Form</legend>
+                    <p>Please fill out the form below to register:</p>
+                <label for="fullname">Full Name:</label>
+                <input type="text" name="fullname" id="fullname" placeholder="Enter your full name" required><br>
+                <label for="email">Email:</label>
+                <input type="email" name="email" id="email" placeholder="Enter your email" required><br>
+                <label for="password">Password:</label>
+                <input type="password" name="password" id="password" placeholder="Enter your password" required><br>
+                <label for="d.o.b">Date of Birth:</label>
+                <input type="date" name="d.o.b" id="d.o.b" placeholder="Enter your date of birth" required><br>
+                <label for="profile_picture">Profile Picture:</label>
+                <input type="file" name="profile_picture" id="profile_picture" accept="image/*" required>
+                
+                <fieldset>
+                    <legend>Gender</legend>
+                    <label><input type="radio" name="gender" value="male">Male</label>
+                    <label><input type="radio" name="gender" value="female">Female</label>
+                    <label><input type="radio" name="gender" value="other">Other</label>
+                    </fieldset>
+                    </fieldset>
+            </form>
             <footer>
                 <p>Stay tuned for more updates on my learning journey!<br>copyright 2025</p>
             </footer>
