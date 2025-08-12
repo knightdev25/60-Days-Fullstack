@@ -33,6 +33,10 @@ input:focus, select:focus, textarea:focus {
     border-color: #4caf50;
     outline: none;
 }
+input[type="checkbox"] {
+    margin-right: 10px;
+    cursor: pointer;
+}
 fieldset {
     border: 1px solid #ddd;
     padding: 15px;
